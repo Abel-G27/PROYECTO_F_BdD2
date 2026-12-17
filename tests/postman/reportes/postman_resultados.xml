@@ -1,0 +1,235 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="FreshMarket API" tests="55" time="0.366">
+  <testsuite name="1. Catalogo e inventario (consultas crudas a las vistas) / Catalogo completo" id="282e3495-2911-41ca-a374-e8abebbf1048" timestamp="2026-12-17T16:42:19.952Z" tests="5" failures="0" errors="0" time="0.054">
+    <testcase name="Estado 200" time="0.054" classname="FreshMarketApi"/>
+    <testcase name="Es una lista con productos" time="0.054" classname="FreshMarketApi"/>
+    <testcase name="Cada producto trae precio_final y stock_disponible" time="0.054" classname="FreshMarketApi"/>
+    <testcase name="Yogurt: precio_final = precio_publico con 20 % de descuento" time="0.054" classname="FreshMarketApi"/>
+    <testcase name="Banano: la promocion vencida no aplica" time="0.054" classname="FreshMarketApi"/>
+  </testsuite>
+  <testsuite name="1. Catalogo e inventario (consultas crudas a las vistas) / Catalogo por categoria" id="76199cd3-171f-4368-9eb1-e1a1dc23e8fe" timestamp="2026-12-17T16:42:19.952Z" tests="2" failures="0" errors="0" time="0.009">
+    <testcase name="Estado 200" time="0.009" classname="FreshMarketApi"/>
+    <testcase name="Solo productos de Carnes" time="0.009" classname="FreshMarketApi"/>
+  </testsuite>
+  <testsuite name="1. Catalogo e inventario (consultas crudas a las vistas) / Catalogo con busqueda" id="273886c4-dd36-4d48-860b-68f5aab829d2" timestamp="2026-12-17T16:42:19.952Z" tests="2" failures="0" errors="0" time="0.006">
+    <testcase name="Estado 200" time="0.006" classname="FreshMarketApi"/>
+    <testcase name="Todos los nombres contienen 'pan'" time="0.006" classname="FreshMarketApi"/>
+  </testsuite>
+  <testsuite name="1. Catalogo e inventario (consultas crudas a las vistas) / Inventario por producto" id="9e49d215-9ef4-45e5-a1fa-f3c5cd906e91" timestamp="2026-12-17T16:42:19.952Z" tests="3" failures="0" errors="0" time="0.006">
+    <testcase name="Estado 200" time="0.006" classname="FreshMarketApi"/>
+    <testcase name="La alerta es agotado, bajo u ok" time="0.006" classname="FreshMarketApi"/>
+    <testcase name="La alerta coincide con el stock y el minimo" time="0.006" classname="FreshMarketApi"/>
+  </testsuite>
+  <testsuite name="1. Catalogo e inventario (consultas crudas a las vistas) / Inventario: solo alertas de stock bajo" id="a2f3b8de-5324-412c-be44-0b113b5eb81e" timestamp="2026-12-17T16:42:19.952Z" tests="2" failures="0" errors="0" time="0.005">
+    <testcase name="Estado 200" time="0.005" classname="FreshMarketApi"/>
+    <testcase name="Todas las filas tienen alerta bajo" time="0.005" classname="FreshMarketApi"/>
+  </testsuite>
+  <testsuite name="1. Catalogo e inventario (consultas crudas a las vistas) / Vencimientos (semaforo)" id="f1044f50-d169-4821-8b1e-3f8c775cd562" timestamp="2026-12-17T16:42:19.952Z" tests="4" failures="0" errors="0" time="0.009">
+    <testcase name="Estado 200" time="0.009" classname="FreshMarketApi"/>
+    <testcase name="El semaforo es vencido, rojo, amarillo o verde" time="0.009" classname="FreshMarketApi"/>
+    <testcase name="Los vencidos tienen dias negativos" time="0.009" classname="FreshMarketApi"/>
+    <testcase name="Ninguno vence en mas de 30 dias" time="0.009" classname="FreshMarketApi"/>
+  </testsuite>
+  <testsuite name="1. Catalogo e inventario (consultas crudas a las vistas) / Vencimientos en rojo (7 dias o menos)" id="e8f24682-35cc-4bea-9eb4-a8c065937d76" timestamp="2026-12-17T16:42:19.952Z" tests="2" failures="0" errors="0" time="0.005">
+    <testcase name="Estado 200" time="0.005" classname="FreshMarketApi"/>
+    <testcase name="Todos en rojo, entre 0 y 7 dias" time="0.005" classname="FreshMarketApi"/>
+  </testsuite>
+  <testsuite name="2. Productos (CRUD con el ORM) / Listar productos" id="747e3c71-b540-41c8-b4d3-bd8932e27fbb" timestamp="2026-12-17T16:42:19.952Z" tests="2" failures="0" errors="0" time="0.008">
+    <testcase name="Estado 200" time="0.008" classname="FreshMarketApi"/>
+    <testcase name="Hay al menos 12 productos" time="0.008" classname="FreshMarketApi"/>
+  </testsuite>
+  <testsuite name="2. Productos (CRUD con el ORM) / Listar productos de una categoria" id="4ad3281e-988b-4f37-9edd-6b60b4e1f305" timestamp="2026-12-17T16:42:19.952Z" tests="2" failures="0" errors="0" time="0.007">
+    <testcase name="Estado 200" time="0.007" classname="FreshMarketApi"/>
+    <testcase name="Todos son de la categoria 2" time="0.007" classname="FreshMarketApi"/>
+  </testsuite>
+  <testsuite name="2. Productos (CRUD con el ORM) / Ver un producto" id="5e8d96fd-c069-4e53-a0cb-4c6867f0903f" timestamp="2026-12-17T16:42:19.952Z" tests="2" failures="0" errors="0" time="0.006">
+    <testcase name="Estado 200" time="0.006" classname="FreshMarketApi"/>
+    <testcase name="Es el producto 5 con su categoria" time="0.006" classname="FreshMarketApi"/>
+  </testsuite>
+  <testsuite name="2. Productos (CRUD con el ORM) / Crear producto" id="e9a834e0-0dc3-4ef6-ae2a-12f0cde4f9c5" timestamp="2026-12-17T16:42:19.952Z" tests="3" failures="0" errors="0" time="0.016">
+    <testcase name="Estado 201" time="0.016" classname="FreshMarketApi"/>
+    <testcase name="Devuelve el producto con id" time="0.016" classname="FreshMarketApi"/>
+    <testcase name="Guarda el precio enviado" time="0.016" classname="FreshMarketApi"/>
+  </testsuite>
+  <testsuite name="2. Productos (CRUD con el ORM) / Crear producto con codigo repetido (409)" id="d996a119-205d-42e5-b034-0195694e977f" timestamp="2026-12-17T16:42:19.952Z" tests="2" failures="0" errors="0" time="0.010">
+    <testcase name="Estado 409" time="0.010" classname="FreshMarketApi"/>
+    <testcase name="Trae un mensaje de error" time="0.010" classname="FreshMarketApi"/>
+  </testsuite>
+  <testsuite name="2. Productos (CRUD con el ORM) / Crear producto sin campos obligatorios (400)" id="a664ba8c-a6fe-4981-a7e9-18738a453ada" timestamp="2026-12-17T16:42:19.952Z" tests="2" failures="0" errors="0" time="0.004">
+    <testcase name="Estado 400" time="0.004" classname="FreshMarketApi"/>
+    <testcase name="Trae un mensaje de error" time="0.004" classname="FreshMarketApi"/>
+  </testsuite>
+  <testsuite name="2. Productos (CRUD con el ORM) / Crear producto con categoria inexistente (400)" id="b807f636-8d8a-4842-870a-211db9002a64" timestamp="2026-12-17T16:42:19.952Z" tests="2" failures="0" errors="0" time="0.007">
+    <testcase name="Estado 400" time="0.007" classname="FreshMarketApi"/>
+    <testcase name="Trae un mensaje de error" time="0.007" classname="FreshMarketApi"/>
+  </testsuite>
+  <testsuite name="2. Productos (CRUD con el ORM) / Crear producto con precio negativo (400)" id="55bdb547-0506-4e57-b055-aa38d27a16a2" timestamp="2026-12-17T16:42:19.952Z" tests="2" failures="0" errors="0" time="0.003">
+    <testcase name="Estado 400" time="0.003" classname="FreshMarketApi"/>
+    <testcase name="Trae un mensaje de error" time="0.003" classname="FreshMarketApi"/>
+  </testsuite>
+  <testsuite name="2. Productos (CRUD con el ORM) / Actualizar producto" id="9a6775b0-c108-4924-9da3-86265064f4d6" timestamp="2026-12-17T16:42:19.952Z" tests="2" failures="0" errors="0" time="0.013">
+    <testcase name="Estado 200" time="0.013" classname="FreshMarketApi"/>
+    <testcase name="El precio cambio a 2.50" time="0.013" classname="FreshMarketApi"/>
+  </testsuite>
+  <testsuite name="2. Productos (CRUD con el ORM) / Ver el producto actualizado" id="692eae76-1929-4b41-a4c4-6243686778f5" timestamp="2026-12-17T16:42:19.952Z" tests="2" failures="0" errors="0" time="0.006">
+    <testcase name="Estado 200" time="0.006" classname="FreshMarketApi"/>
+    <testcase name="Conserva el cambio" time="0.006" classname="FreshMarketApi"/>
+  </testsuite>
+  <testsuite name="2. Productos (CRUD con el ORM) / Eliminar producto" id="2ca35571-2a58-4f06-bdb4-aab61b410d92" timestamp="2026-12-17T16:42:19.952Z" tests="1" failures="0" errors="0" time="0.006">
+    <testcase name="Estado 204" time="0.006" classname="FreshMarketApi"/>
+  </testsuite>
+  <testsuite name="2. Productos (CRUD con el ORM) / Ver producto eliminado (404)" id="a3e396c9-47f0-4523-b424-b703d1243fbe" timestamp="2026-12-17T16:42:19.952Z" tests="2" failures="0" errors="0" time="0.005">
+    <testcase name="Estado 404" time="0.005" classname="FreshMarketApi"/>
+    <testcase name="Trae un mensaje de error" time="0.005" classname="FreshMarketApi"/>
+  </testsuite>
+  <testsuite name="2. Productos (CRUD con el ORM) / Eliminar producto con ventas (409)" id="a6c9a1c5-b21e-4f02-ab3a-abe3eb410a06" timestamp="2026-12-17T16:42:19.952Z" tests="2" failures="0" errors="0" time="0.006">
+    <testcase name="Estado 409" time="0.006" classname="FreshMarketApi"/>
+    <testcase name="Trae un mensaje de error" time="0.006" classname="FreshMarketApi"/>
+  </testsuite>
+  <testsuite name="2. Productos (CRUD con el ORM) / Id no numerico (400)" id="617c8198-a294-43b0-8fef-c02ac1f7fd67" timestamp="2026-12-17T16:42:19.952Z" tests="2" failures="0" errors="0" time="0.003">
+    <testcase name="Estado 400" time="0.003" classname="FreshMarketApi"/>
+    <testcase name="Trae un mensaje de error" time="0.003" classname="FreshMarketApi"/>
+  </testsuite>
+  <testsuite name="2. Productos (CRUD con el ORM) / Precio con promocion (procedimiento)" id="c5ce3dce-9066-405d-b67a-e917ee45e932" timestamp="2026-12-17T16:42:19.952Z" tests="3" failures="0" errors="0" time="0.005">
+    <testcase name="Estado 200" time="0.005" classname="FreshMarketApi"/>
+    <testcase name="Tiene descuento por la promocion" time="0.005" classname="FreshMarketApi"/>
+    <testcase name="total = cantidad x precio_unitario - descuento" time="0.005" classname="FreshMarketApi"/>
+  </testsuite>
+  <testsuite name="2. Productos (CRUD con el ORM) / Precio sin promocion" id="f485c6ef-75fb-4ce6-8843-219c934aa927" timestamp="2026-12-17T16:42:19.952Z" tests="2" failures="0" errors="0" time="0.005">
+    <testcase name="Estado 200" time="0.005" classname="FreshMarketApi"/>
+    <testcase name="Sin descuento: total = 2 x precio" time="0.005" classname="FreshMarketApi"/>
+  </testsuite>
+  <testsuite name="2. Productos (CRUD con el ORM) / Precio de producto inexistente (404)" id="71215d85-245b-4c59-845d-bcd3cd309b8e" timestamp="2026-12-17T16:42:19.952Z" tests="2" failures="0" errors="0" time="0.004">
+    <testcase name="Estado 404" time="0.004" classname="FreshMarketApi"/>
+    <testcase name="Trae un mensaje de error" time="0.004" classname="FreshMarketApi"/>
+  </testsuite>
+  <testsuite name="3. Clientes (CRUD con el ORM) / Listar clientes" id="bc5c2beb-bc8a-4aac-9273-fab0620b1b4b" timestamp="2026-12-17T16:42:19.952Z" tests="2" failures="0" errors="0" time="0.005">
+    <testcase name="Estado 200" time="0.005" classname="FreshMarketApi"/>
+    <testcase name="Hay clientes" time="0.005" classname="FreshMarketApi"/>
+  </testsuite>
+  <testsuite name="3. Clientes (CRUD con el ORM) / Ver un cliente" id="d4373e5f-aab8-4b8f-9297-e11cd4c75e2f" timestamp="2026-12-17T16:42:19.952Z" tests="2" failures="0" errors="0" time="0.004">
+    <testcase name="Estado 200" time="0.004" classname="FreshMarketApi"/>
+    <testcase name="Es el cliente 1" time="0.004" classname="FreshMarketApi"/>
+  </testsuite>
+  <testsuite name="3. Clientes (CRUD con el ORM) / Crear cliente" id="2c8884ee-ccfc-459e-b7e7-0d2e4b7078b1" timestamp="2026-12-17T16:42:19.952Z" tests="2" failures="0" errors="0" time="0.006">
+    <testcase name="Estado 201" time="0.006" classname="FreshMarketApi"/>
+    <testcase name="Devuelve el id" time="0.006" classname="FreshMarketApi"/>
+  </testsuite>
+  <testsuite name="3. Clientes (CRUD con el ORM) / Crear cliente con email repetido (409)" id="d97a8423-f45b-4e42-81d2-f60a8ad328d7" timestamp="2026-12-17T16:42:19.952Z" tests="2" failures="0" errors="0" time="0.006">
+    <testcase name="Estado 409" time="0.006" classname="FreshMarketApi"/>
+    <testcase name="Trae un mensaje de error" time="0.006" classname="FreshMarketApi"/>
+  </testsuite>
+  <testsuite name="3. Clientes (CRUD con el ORM) / Crear cliente con email invalido (400)" id="30ba32bc-126e-4749-b937-bf6c4003360d" timestamp="2026-12-17T16:42:19.952Z" tests="2" failures="0" errors="0" time="0.003">
+    <testcase name="Estado 400" time="0.003" classname="FreshMarketApi"/>
+    <testcase name="Trae un mensaje de error" time="0.003" classname="FreshMarketApi"/>
+  </testsuite>
+  <testsuite name="3. Clientes (CRUD con el ORM) / Actualizar cliente" id="5a15dba7-acf3-4784-8bda-a15bbe474ea5" timestamp="2026-12-17T16:42:19.952Z" tests="2" failures="0" errors="0" time="0.006">
+    <testcase name="Estado 200" time="0.006" classname="FreshMarketApi"/>
+    <testcase name="El telefono cambio" time="0.006" classname="FreshMarketApi"/>
+  </testsuite>
+  <testsuite name="3. Clientes (CRUD con el ORM) / Eliminar cliente" id="2956ab84-fca0-47c9-8da3-5c2eb7ca1734" timestamp="2026-12-17T16:42:19.952Z" tests="1" failures="0" errors="0" time="0.005">
+    <testcase name="Estado 204" time="0.005" classname="FreshMarketApi"/>
+  </testsuite>
+  <testsuite name="3. Clientes (CRUD con el ORM) / Ver cliente eliminado (404)" id="111785b5-b381-4736-a454-0ab5f8e82138" timestamp="2026-12-17T16:42:19.952Z" tests="2" failures="0" errors="0" time="0.005">
+    <testcase name="Estado 404" time="0.005" classname="FreshMarketApi"/>
+    <testcase name="Trae un mensaje de error" time="0.005" classname="FreshMarketApi"/>
+  </testsuite>
+  <testsuite name="3. Clientes (CRUD con el ORM) / Eliminar cliente con pedidos (409)" id="79ed8712-7b17-4b15-8c0d-587a91209f78" timestamp="2026-12-17T16:42:19.952Z" tests="2" failures="0" errors="0" time="0.005">
+    <testcase name="Estado 409" time="0.005" classname="FreshMarketApi"/>
+    <testcase name="Trae un mensaje de error" time="0.005" classname="FreshMarketApi"/>
+  </testsuite>
+  <testsuite name="4. Pedidos (procedimiento procesar_pedido con FEFO) / Antes: lote de leche que vence primero" id="b6697253-d88f-4d5b-a686-63a5225892c8" timestamp="2026-12-17T16:42:19.952Z" tests="2" failures="0" errors="0" time="0.005">
+    <testcase name="Estado 200" time="0.005" classname="FreshMarketApi"/>
+    <testcase name="Hay leche por vencer" time="0.005" classname="FreshMarketApi"/>
+  </testsuite>
+  <testsuite name="4. Pedidos (procedimiento procesar_pedido con FEFO) / Crear pedido de la app" id="3944cb2e-67e1-47ff-a176-6644a0fc5e82" timestamp="2026-12-17T16:42:19.952Z" tests="6" failures="0" errors="0" time="0.011">
+    <testcase name="Estado 201" time="0.011" classname="FreshMarketApi"/>
+    <testcase name="Nace pendiente y por la app" time="0.011" classname="FreshMarketApi"/>
+    <testcase name="Tiene 2 productos" time="0.011" classname="FreshMarketApi"/>
+    <testcase name="total = suma de subtotales" time="0.011" classname="FreshMarketApi"/>
+    <testcase name="El yogurt lleva el descuento de la promocion" time="0.011" classname="FreshMarketApi"/>
+    <testcase name="Guarda el costo real de los lotes" time="0.011" classname="FreshMarketApi"/>
+  </testsuite>
+  <testsuite name="4. Pedidos (procedimiento procesar_pedido con FEFO) / Despues: FEFO desconto del lote que vence primero" id="1cbbbdec-c1ae-4ff0-8235-23b358b6cec4" timestamp="2026-12-17T16:42:19.952Z" tests="2" failures="0" errors="0" time="0.006">
+    <testcase name="Estado 200" time="0.006" classname="FreshMarketApi"/>
+    <testcase name="El lote que vence primero bajo 2 unidades" time="0.006" classname="FreshMarketApi"/>
+  </testsuite>
+  <testsuite name="4. Pedidos (procedimiento procesar_pedido con FEFO) / Crear venta en tienda sin cliente" id="0e3267bf-41db-49fe-b620-439b82ef6a27" timestamp="2026-12-17T16:42:19.952Z" tests="3" failures="0" errors="0" time="0.008">
+    <testcase name="Estado 201" time="0.008" classname="FreshMarketApi"/>
+    <testcase name="En tienda nace entregado" time="0.008" classname="FreshMarketApi"/>
+    <testcase name="No tiene cliente" time="0.008" classname="FreshMarketApi"/>
+  </testsuite>
+  <testsuite name="4. Pedidos (procedimiento procesar_pedido con FEFO) / Pedido sin stock suficiente (409)" id="fe83972c-0fc7-4f3b-8047-b251a2cd0286" timestamp="2026-12-17T16:42:19.952Z" tests="3" failures="0" errors="0" time="0.005">
+    <testcase name="Estado 409" time="0.005" classname="FreshMarketApi"/>
+    <testcase name="Trae un mensaje de error" time="0.005" classname="FreshMarketApi"/>
+    <testcase name="El mensaje explica el stock" time="0.005" classname="FreshMarketApi"/>
+  </testsuite>
+  <testsuite name="4. Pedidos (procedimiento procesar_pedido con FEFO) / Pedido de la app sin cliente (400)" id="43ed7f84-e3ff-4e94-88c8-6a4b8ff5a4a3" timestamp="2026-12-17T16:42:19.952Z" tests="2" failures="0" errors="0" time="0.004">
+    <testcase name="Estado 400" time="0.004" classname="FreshMarketApi"/>
+    <testcase name="Trae un mensaje de error" time="0.004" classname="FreshMarketApi"/>
+  </testsuite>
+  <testsuite name="4. Pedidos (procedimiento procesar_pedido con FEFO) / Pedido con producto inexistente (404)" id="378fa1e3-8919-49fe-97a5-d970fac7329c" timestamp="2026-12-17T16:42:19.952Z" tests="2" failures="0" errors="0" time="0.004">
+    <testcase name="Estado 404" time="0.004" classname="FreshMarketApi"/>
+    <testcase name="Trae un mensaje de error" time="0.004" classname="FreshMarketApi"/>
+  </testsuite>
+  <testsuite name="4. Pedidos (procedimiento procesar_pedido con FEFO) / Pedido con metodo de pago invalido (400)" id="7780ccbb-2f20-44b4-b690-b198b7d2f9bf" timestamp="2026-12-17T16:42:19.952Z" tests="2" failures="0" errors="0" time="0.003">
+    <testcase name="Estado 400" time="0.003" classname="FreshMarketApi"/>
+    <testcase name="Trae un mensaje de error" time="0.003" classname="FreshMarketApi"/>
+  </testsuite>
+  <testsuite name="4. Pedidos (procedimiento procesar_pedido con FEFO) / Pedido sin productos (400)" id="d0d04682-dcef-42a1-bdda-adf7e09671f5" timestamp="2026-12-17T16:42:19.952Z" tests="2" failures="0" errors="0" time="0.002">
+    <testcase name="Estado 400" time="0.002" classname="FreshMarketApi"/>
+    <testcase name="Trae un mensaje de error" time="0.002" classname="FreshMarketApi"/>
+  </testsuite>
+  <testsuite name="4. Pedidos (procedimiento procesar_pedido con FEFO) / Pedido con JSON mal escrito (400)" id="97205bcc-03cd-47cb-a7d9-08b800f446c3" timestamp="2026-12-17T16:42:19.952Z" tests="2" failures="0" errors="0" time="0.003">
+    <testcase name="Estado 400" time="0.003" classname="FreshMarketApi"/>
+    <testcase name="Trae un mensaje de error" time="0.003" classname="FreshMarketApi"/>
+  </testsuite>
+  <testsuite name="4. Pedidos (procedimiento procesar_pedido con FEFO) / Listar pedidos" id="e25f4326-0459-489c-a980-b81b85e65709" timestamp="2026-12-17T16:42:19.952Z" tests="2" failures="0" errors="0" time="0.009">
+    <testcase name="Estado 200" time="0.009" classname="FreshMarketApi"/>
+    <testcase name="Cada pedido trae su total" time="0.009" classname="FreshMarketApi"/>
+  </testsuite>
+  <testsuite name="4. Pedidos (procedimiento procesar_pedido con FEFO) / Listar pedidos de la tienda" id="c5cc22d5-d6c1-411c-b80d-47f58340f10a" timestamp="2026-12-17T16:42:19.952Z" tests="2" failures="0" errors="0" time="0.007">
+    <testcase name="Estado 200" time="0.007" classname="FreshMarketApi"/>
+    <testcase name="Todos son de la tienda" time="0.007" classname="FreshMarketApi"/>
+  </testsuite>
+  <testsuite name="4. Pedidos (procedimiento procesar_pedido con FEFO) / Ver el pedido creado" id="39a348ab-e46d-48ba-9a34-989c09df8e97" timestamp="2026-12-17T16:42:19.952Z" tests="2" failures="0" errors="0" time="0.005">
+    <testcase name="Estado 200" time="0.005" classname="FreshMarketApi"/>
+    <testcase name="Es el pedido creado" time="0.005" classname="FreshMarketApi"/>
+  </testsuite>
+  <testsuite name="4. Pedidos (procedimiento procesar_pedido con FEFO) / Cambiar estado a enviado" id="023b1ad9-5765-40ff-ade2-abc941081e06" timestamp="2026-12-17T16:42:19.952Z" tests="2" failures="0" errors="0" time="0.007">
+    <testcase name="Estado 200" time="0.007" classname="FreshMarketApi"/>
+    <testcase name="Quedo enviado" time="0.007" classname="FreshMarketApi"/>
+  </testsuite>
+  <testsuite name="4. Pedidos (procedimiento procesar_pedido con FEFO) / Estado invalido (400)" id="7a898723-eac4-4cd6-82f4-b3101074cd99" timestamp="2026-12-17T16:42:19.952Z" tests="2" failures="0" errors="0" time="0.003">
+    <testcase name="Estado 400" time="0.003" classname="FreshMarketApi"/>
+    <testcase name="Trae un mensaje de error" time="0.003" classname="FreshMarketApi"/>
+  </testsuite>
+  <testsuite name="4. Pedidos (procedimiento procesar_pedido con FEFO) / Pedido inexistente (404)" id="9a785939-4ed0-4809-bf4c-689262c1fb6e" timestamp="2026-12-17T16:42:19.952Z" tests="2" failures="0" errors="0" time="0.005">
+    <testcase name="Estado 404" time="0.005" classname="FreshMarketApi"/>
+    <testcase name="Trae un mensaje de error" time="0.005" classname="FreshMarketApi"/>
+  </testsuite>
+  <testsuite name="5. Compras (cargadas por el ETL, recibidas con procedimiento) / Listar ordenes de compra" id="824b0602-94d4-411a-82a4-94a2323e7478" timestamp="2026-12-17T16:42:19.952Z" tests="2" failures="0" errors="0" time="0.006">
+    <testcase name="Estado 200" time="0.006" classname="FreshMarketApi"/>
+    <testcase name="Es una lista" time="0.006" classname="FreshMarketApi"/>
+  </testsuite>
+  <testsuite name="5. Compras (cargadas por el ETL, recibidas con procedimiento) / Ordenes pendientes" id="614a29cd-3d43-4cf2-b4fb-f3dc55bd2ab2" timestamp="2026-12-17T16:42:19.952Z" tests="2" failures="0" errors="0" time="0.005">
+    <testcase name="Estado 200" time="0.005" classname="FreshMarketApi"/>
+    <testcase name="Todas estan pendientes" time="0.005" classname="FreshMarketApi"/>
+  </testsuite>
+  <testsuite name="5. Compras (cargadas por el ETL, recibidas con procedimiento) / Recibir orden (crea lotes)" id="23109f67-69d5-4bdc-8188-a1906518aad7" timestamp="2026-12-17T16:42:19.952Z" tests="2" failures="0" errors="0" time="0.005">
+    <testcase name="Estado 200" time="0.005" classname="FreshMarketApi"/>
+    <testcase name="Creo al menos un lote" time="0.005" classname="FreshMarketApi"/>
+  </testsuite>
+  <testsuite name="5. Compras (cargadas por el ETL, recibidas con procedimiento) / Recibir la misma orden otra vez" id="a479ad7d-2a94-488a-a30c-e566243acc78" timestamp="2026-12-17T16:42:19.952Z" tests="2" failures="0" errors="0" time="0.004">
+    <testcase name="Responde 409" time="0.004" classname="FreshMarketApi"/>
+    <testcase name="Trae un mensaje de error" time="0.004" classname="FreshMarketApi"/>
+  </testsuite>
+  <testsuite name="5. Compras (cargadas por el ETL, recibidas con procedimiento) / Recibir orden inexistente (404)" id="e855d522-0199-4278-b5ed-22dc7535f174" timestamp="2026-12-17T16:42:19.952Z" tests="2" failures="0" errors="0" time="0.003">
+    <testcase name="Estado 404" time="0.003" classname="FreshMarketApi"/>
+    <testcase name="Trae un mensaje de error" time="0.003" classname="FreshMarketApi"/>
+  </testsuite>
+  <testsuite name="5. Compras (cargadas por el ETL, recibidas con procedimiento) / Ruta inexistente (404)" id="2d5d79be-37b6-45a7-86d3-0024ec96f963" timestamp="2026-12-17T16:42:19.952Z" tests="2" failures="0" errors="0" time="0.003">
+    <testcase name="Estado 404" time="0.003" classname="FreshMarketApi"/>
+    <testcase name="Trae un mensaje de error" time="0.003" classname="FreshMarketApi"/>
+  </testsuite>
+</testsuites>
