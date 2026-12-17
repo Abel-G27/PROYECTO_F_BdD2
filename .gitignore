@@ -1,0 +1,6 @@
+node_modules/
+etl/logs/*.log
+tests/jmeter/reportes/*
+!tests/jmeter/reportes/.gitkeep
+*.jtl
+.DS_Store
